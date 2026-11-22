@@ -1,3 +1,9 @@
+# RELEASE VERSION: 22nd November 2026
+
+##### Adyen payments failure <span class="ticket">ID-895</span>  
+ Resolved an issue where Adyen payments could unexpectedly fail due to printer status checks.  
+  <span class="bug">Bug</span>  
+  
 # RELEASE VERSION: 20th November 2026
 
 ##### [API] Manual discount & supervisor authorisation <span class="ticket">ID-666</span>  
