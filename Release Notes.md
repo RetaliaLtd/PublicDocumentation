@@ -1,5 +1,9 @@
 # RELEASE VERSION: 7th December 2026
 
+##### Decommission ms-transaction <span class="ticket">ID-820</span>  
+ Sales and summary reports have been updated to include previously missing transactions, which may result in higher reported sales totals.  
+  <span class="new">New Feature</span>  
+  
 ##### Demo data clerks cannot sign in because the seed stores their passwords in plain text <span class="ticket">ID-1359</span>  
  Clerks in newly created demo stores can now successfully sign in to the POS using their assigned demo passwords.  
   <span class="bug">Bug</span>  
