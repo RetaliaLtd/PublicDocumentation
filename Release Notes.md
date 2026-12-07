@@ -1,3 +1,9 @@
+# RELEASE VERSION: 7th December 2026
+
+##### Demo data clerks cannot sign in because the seed stores their passwords in plain text <span class="ticket">ID-1359</span>  
+ Clerks in newly created demo stores can now successfully sign in to the POS using their assigned demo passwords.  
+  <span class="bug">Bug</span>  
+  
 # RELEASE VERSION: 22nd November 2026
 
 ##### Adyen payments failure <span class="ticket">ID-895</span>  
