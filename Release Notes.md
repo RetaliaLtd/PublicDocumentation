@@ -1,3 +1,9 @@
+# RELEASE VERSION: 15th December 2026
+
+##### Analysis Sales "qty on hand" KPI showing incorrect values when changing date filters <span class="ticket">ID-786</span>  
+ Fixed an issue where the "quantity on hand" value in Sales Analysis incorrectly changed when applying date filters, ensuring it now accurately reflects your current stock.  
+  <span class="bug">Bug</span>  
+  
 # RELEASE VERSION: 7th December 2026
 
 ##### Decommission ms-transaction <span class="ticket">ID-820</span>  
