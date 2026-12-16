@@ -1,5 +1,9 @@
 # RELEASE VERSION: 16th December 2026
 
+##### Brandy Melville Pos shows a generic "Failure" with no reason when an Adyen card payment fails at the terminal <span class="ticket">ID-922</span>  
+ When a card payment fails, the POS now displays the specific decline reason so cashiers know why the transaction was refused.  
+  <span class="bug">Bug</span>  
+  
 ##### Connector stops responding and needs a manual restart when the receipt printer goes silent <span class="ticket">ID-944</span>  
  Fixed an issue where the till and cash drawer could stop responding and require a manual restart if the receipt printer became unresponsive.  
   <span class="bug">Bug</span>  
