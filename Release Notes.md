@@ -1,3 +1,9 @@
+# RELEASE VERSION: 16th December 2026
+
+##### Card payments stall for five seconds and fail when the receipt printer stops responding <span class="ticket">ID-943</span>  
+ Fixed an issue where card payments could stall or fail to reach the card terminal if the receipt printer stopped responding.  
+  <span class="bug">Bug</span>  
+  
 # RELEASE VERSION: 15th December 2026
 
 ##### Analysis Sales "qty on hand" KPI showing incorrect values when changing date filters <span class="ticket">ID-786</span>  
