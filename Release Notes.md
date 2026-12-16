@@ -1,5 +1,9 @@
 # RELEASE VERSION: 16th December 2026
 
+##### Glasgow Life - Inventory > Transfers "Total Cost" shows 0.000 for Shopify Transfer In's to Online Shop (correct in Analysis > Movements) <span class="ticket">ID-851</span>  
+ Stock transfers generated from Shopify now accurately display their total cost on the Inventory Transfers screen.  
+  <span class="bug">Bug</span>  
+  
 ##### Brandy Melville POS shows no payment status while the Adyen terminal waits for the shopper <span class="ticket">ID-926</span>  
  The POS now displays a clear waiting message while the payment terminal awaits customer action, making it easy to see that the transaction is still in progress.  
   <span class="bug">Bug</span>  
