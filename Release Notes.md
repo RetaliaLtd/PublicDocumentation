@@ -1,5 +1,9 @@
 # RELEASE VERSION: 16th December 2026
 
+##### Brandy Melville POS shows no payment status while the Adyen terminal waits for the shopper <span class="ticket">ID-926</span>  
+ The POS now displays a clear waiting message while the payment terminal awaits customer action, making it easy to see that the transaction is still in progress.  
+  <span class="bug">Bug</span>  
+  
 ##### Brandy Melville Pos shows a generic "Failure" with no reason when an Adyen card payment fails at the terminal <span class="ticket">ID-922</span>  
  When a card payment fails, the POS now displays the specific decline reason so cashiers know why the transaction was refused.  
   <span class="bug">Bug</span>  
