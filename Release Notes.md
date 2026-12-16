@@ -1,5 +1,9 @@
 # RELEASE VERSION: 16th December 2026
 
+##### Connector stops responding and needs a manual restart when the receipt printer goes silent <span class="ticket">ID-944</span>  
+ Fixed an issue where the till and cash drawer could stop responding and require a manual restart if the receipt printer became unresponsive.  
+  <span class="bug">Bug</span>  
+  
 ##### Card payments stall for five seconds and fail when the receipt printer stops responding <span class="ticket">ID-943</span>  
  Fixed an issue where card payments could stall or fail to reach the card terminal if the receipt printer stopped responding.  
   <span class="bug">Bug</span>  
