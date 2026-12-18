@@ -1,3 +1,9 @@
+# RELEASE VERSION: 18th December 2026
+
+##### Till gets no card terminal update for up to 30 seconds during a card payment <span class="ticket">ID-1417</span>  
+ Resolved an issue where the till could appear frozen without status updates while waiting for a customer to complete a card payment.  
+  <span class="bug">Bug</span>  
+  
 # RELEASE VERSION: 16th December 2026
 
 ##### Glasgow Life - Inventory > Transfers "Total Cost" shows 0.000 for Shopify Transfer In's to Online Shop (correct in Analysis > Movements) <span class="ticket">ID-851</span>  
